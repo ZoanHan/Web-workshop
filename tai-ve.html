@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Tải Workshop cho Windows và Mac chip Apple.">
-<title>Tải Workshop 0.1.4.1</title>
+<title>Tải Workshop 0.1.4.2</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="chung.css">
 </head>
@@ -15,18 +15,18 @@
 <header class="dau">
   <div class="khung">
     <div>
-      <h1>Tải Workshop 0.1.4.1</h1>
+      <h1>Tải Workshop 0.1.4.2</h1>
       <p class="y">Chọn đúng máy của bạn. Lần mở đầu máy sẽ cảnh báo, các bước ở ngay bên dưới.</p>
       <ul class="chon">
         <li id="win">
           <h2>Windows</h2>
-          <p>Windows 11, hoặc 10 bản 1809 trở lên. Tệp 23 MB.</p>
-          <a class="tai" data-may="win" data-tep="Workshop-0.1.4.1-cai-dat.exe" href="#cai">Tải cho Windows</a>
+          <p>Windows 11, hoặc 10 bản 1809 trở lên. Tệp 24 MB.</p>
+          <a class="tai" data-may="win" data-tep="Workshop-0.1.4.2-cai-dat.exe" href="#cai">Tải cho Windows</a>
         </li>
         <li id="mac">
           <h2>Mac chip Apple <span class="nhan">(bản thử)</span></h2>
-          <p>M1 trở lên, macOS 13 trở lên. Tệp 53 MB. Máy chip Intel chưa dùng được.</p>
-          <a class="tai" data-may="mac" data-tep="Workshop-0.1.4.1-mac-chip-apple.tar.gz" href="#cai">Tải cho Mac</a>
+          <p>M1 trở lên, macOS 13 trở lên. Tệp 52 MB. Máy chip Intel chưa dùng được.</p>
+          <a class="tai" data-may="mac" data-tep="Workshop-0.1.4.2-mac-chip-apple.tar.gz" href="#cai">Tải cho Mac</a>
         </li>
       </ul>
       <p id="bao" role="status"></p>
@@ -66,6 +66,7 @@
 
   <section>
     <h2>Cần chuẩn bị gì</h2>
+    <p>Chưa quen với key hay Docker? <a href="chuan-bi.html">Xem hướng dẫn từng bước cho người mới</a>.</p>
     <dl class="can">
       <div><dt>Một key AI miễn phí</dt><dd>Tạo ở <a href="https://aistudio.google.com/apikey">Google AI Studio</a> hoặc <a href="https://console.groq.com/keys">Groq</a>, rồi dán vào trang Thiết lập của Workshop. Có cả hai thì kiểm chéo tốt hơn. Google chỉ cho người từ 18 tuổi dùng, và đừng gửi key cho ai.</dd></div>
       <div><dt>Docker Desktop, nếu cần</dt><dd>Chỉ cần khi làm hình, video, trang web hay code. Viết tài liệu thì không cần. Tải ở <a href="https://www.docker.com/products/docker-desktop/">trang của Docker</a>.</dd></div>
@@ -73,8 +74,8 @@
     <details>
       <summary>Kiểm tệp tải về có còn nguyên không</summary>
       <div>
-        <p>Windows: mở PowerShell ở thư mục chứa tệp, gõ <code>Get-FileHash .\Workshop-0.1.4.1-cai-dat.exe</code>. Kết quả phải là:<br><code>9c4d408900edaa31552d2f4161cf3bb43a40708511615378e5e7473836143739</code></p>
-        <p>Mac: mở Terminal, gõ <code>shasum -a 256 ~/Downloads/Workshop-0.1.4.1-mac-chip-apple.tar.gz</code>. Kết quả phải là:<br><code>82b7a58b1ed2119168179677029c40679f828b91a98bf24483ba33ef6997585a</code></p>
+        <p>Windows: mở PowerShell ở thư mục chứa tệp, gõ <code>Get-FileHash .\Workshop-0.1.4.2-cai-dat.exe</code>. Kết quả phải là:<br><code>c0dc455793df5ce8e04f45524928a7672784579b046c4eb0458186e84f05e709</code></p>
+        <p>Mac: mở Terminal, gõ <code>shasum -a 256 ~/Downloads/Workshop-0.1.4.2-mac-chip-apple.tar.gz</code>. Kết quả phải là:<br><code>f5338e69f02f2a7af0b09fa55d745a6148d529f16d12cf54c6f1604d3c2d8a86</code></p>
         <p>Khác thì xóa tệp và tải lại. Muốn chắc hơn, hãy hỏi người đưa bạn trang này đọc lại mã qua tin nhắn.</p>
       </div>
     </details>
@@ -84,6 +85,7 @@
   <div class="khung">
     <p>Trang này dành cho bạn bè của tác giả. Bạn được cài và dùng miễn phí; xin đừng đăng lại bộ cài hay dịch ngược phần mềm. <a href="GIAY-PHEP.txt">Đọc giấy phép</a></p>
     <p>Có lỗi hay ý tưởng? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCnk3tFpc62gpES6MUxeapqPNou0ANoE16ldsWdOS7lVvhgw/viewform">Viết vào form góp ý</a>, đừng ghi key hay thông tin riêng tư. Trang này không đặt cookie và không theo dõi bạn.</p>
+    <p id="loi-ung-ho" hidden><a href="ung-ho.html">Hỗ trợ nhà sáng tạo nhỏ</a></p>
   </div>
 </footer>
 <script src="chung.js"></script>

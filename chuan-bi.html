@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Lấy key, cài Docker và Ollama cho Workshop, hướng dẫn từng bước cho người mới.">
+<title>Chuẩn bị máy cho Workshop</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="chung.css">
+</head>
+<body>
+<a class="bo-qua" href="#chinh">Tới nội dung chính</a>
+<nav class="nav" aria-label="Trang"><div class="khung"><a class="ten" href="index.html"><img src="icon.svg" alt="">Workshop</a><a href="san-pham.html">Sản phẩm</a><a href="huong-dan.html">Hướng dẫn</a><a href="co-gi-moi.html">Có gì mới</a><a href="tai-ve.html">Tải về</a></div></nav>
+<header class="dau gon"><div class="khung"><div><h1>Chuẩn bị máy</h1><p class="y">Làm lần lượt từ trên xuống. Chỉ viết tài liệu thì xong bước 1 là dùng được.</p></div></div></header>
+<nav class="muc-luc" aria-label="Mục trong trang"><div class="khung"><a href="#chon">Bạn cần gì</a><a href="#key">1. Lấy key</a><a href="#docker">2. Docker</a><a href="#ollama">3. Ollama</a><a href="#kiem">4. Kiểm lại</a></div></nav>
+<main id="chinh" class="khung">
+  <section id="chon">
+    <h2>Bạn cần cài những gì?</h2>
+    <div class="lua">
+      <div><h3>Chỉ viết tài liệu</h3><p>Lấy key ở bước 1. Bỏ qua Docker và Ollama.</p></div>
+      <div><h3>Muốn làm hình, video, code</h3><p>Bước 1, rồi cài Docker ở bước 2. Máy nên có từ 8 GB RAM.</p></div>
+      <div><h3>Có tài liệu không được gửi lên mạng</h3><p>Thêm Ollama ở bước 3, để AI chạy ngay trên máy.</p></div>
+    </div>
+  </section>
+  <section id="key">
+    <h2>1. Lấy key miễn phí</h2>
+    <p>Key là một dãy chữ và số, giống mật khẩu, để Workshop dùng AI bằng tài khoản của bạn. Lấy một key là chạy được; có cả hai thì hai AI kiểm chéo nhau tốt hơn.</p>
+    <h3 style="margin-top:28px;font-size:21px">Key Gemini của Google</h3>
+    <a class="mo" href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Mở trang lấy key Gemini</a>
+    <ol class="buoc">
+      <li><b>Đăng nhập tài khoản Google, đồng ý điều khoản</b>Google yêu cầu từ 18 tuổi. Người mới thường được tạo sẵn một dự án và một key.</li>
+      <li><b>Chưa thấy key nào thì bấm Create API key</b>Đừng bật thanh toán cho dự án này, vì khi đó không còn là gói miễn phí.</li>
+      <li><b>Bấm biểu tượng sao chép cạnh key</b>Chép cả dãy, đừng bôi đen bằng tay vì dễ thiếu.</li>
+      <li><b>Trong Workshop, mở Thiết lập, mục Key của bạn</b>Dán vào hàng Gemini rồi bấm Lưu key. Workshop tự kiểm và báo key có dùng được không.</li>
+    </ol>
+    <h3 style="margin-top:20px;font-size:21px">Key Groq</h3>
+    <a class="mo" href="https://console.groq.com/keys" target="_blank" rel="noreferrer">Mở trang lấy key Groq</a>
+    <ol class="buoc">
+      <li><b>Đăng nhập bằng tài khoản Google hoặc email</b>Gói miễn phí không hỏi thẻ ngân hàng.</li>
+      <li><b>Bấm Create API Key, đặt tên là workshop</b>Tên chỉ để bạn nhớ.</li>
+      <li><b>Chép key ngay</b>Key bắt đầu bằng <code>gsk_</code> và chỉ hiện một lần. Lỡ đóng thì tạo key khác.</li>
+      <li><b>Dán vào hàng Groq trong Workshop rồi bấm Lưu key</b></li>
+    </ol>
+    <p class="dan">Đừng gửi key cho ai, kể cả người đưa bạn Workshop. Lỡ lộ thì vào đúng trang trên, xóa key đó và tạo key mới.</p>
+  </section>
+  <section id="docker">
+    <h2>2. Cài Docker, nếu làm hình, video hoặc code</h2>
+    <p>Docker là chiếc hộp kín để Workshop vẽ hình, dựng video và chạy thử mã mà không đụng tới tệp của bạn. Bạn chỉ cần cài và mở nó, không phải học cách dùng.</p>
+    <a class="mo" href="https://www.docker.com/products/docker-desktop/" target="_blank" rel="noreferrer">Mở trang tải Docker Desktop</a>
+    <ol class="buoc">
+      <li><b>Tải đúng bản cho máy</b>Windows thường là AMD64, kể cả máy dùng chip Intel. Mac chip M thì chọn Apple Silicon.</li>
+      <li><b>Cài, giữ nguyên các lựa chọn có sẵn, khởi động lại máy nếu được hỏi</b>Trên Windows, Docker có thể yêu cầu cài thêm WSL, bạn đồng ý.</li>
+      <li><b>Mở Docker Desktop và chờ</b>Bỏ qua bước đăng nhập nếu bị hỏi. Khi Docker báo Engine running là sẵn sàng.</li>
+      <li><b>Trong Workshop, mở Thiết lập, chọn khối muốn làm rồi bấm Tải phần đã chọn</b>Có thể mất vài chục phút. Lần sau không phải tải lại.</li>
+    </ol>
+    <details class="loi"><summary>Docker báo lỗi hoặc không chạy</summary><div>
+      <p><b>Báo thiếu virtualization:</b> tính năng ảo hóa đang tắt trong BIOS của máy. Tìm “bật ảo hóa” kèm tên máy bạn, hoặc nhờ người rành giúp.</p>
+      <p><b>Báo WSL cũ hoặc thiếu:</b> mở PowerShell bằng quyền quản trị, gõ <code>wsl --update</code>, xong thì khởi động lại máy.</p>
+      <p><b>Workshop vẫn báo chưa có Docker:</b> xem Docker Desktop đã mở chưa, rồi bấm Kiểm tra lại ở trang Thiết lập.</p>
+      <p><b>Máy quá cũ:</b> Docker cần Windows 10 bản 22H2 hoặc Windows 11 bản 23H2 trở lên.</p>
+    </div></details>
+  </section>
+  <section id="ollama">
+    <h2>3. Cài Ollama, nếu có tài liệu Riêng tư</h2>
+    <p>Ollama chạy AI ngay trên máy bạn, không gửi gì đi. Nó chậm hơn và cần nhiều RAM hơn AI trên mạng.</p>
+    <a class="mo" href="https://ollama.com/download" target="_blank" rel="noreferrer">Mở trang tải Ollama</a>
+    <ol class="buoc">
+      <li><b>Tải, cài và mở Ollama</b>Nó chạy ẩn. Windows để biểu tượng ở khay cạnh đồng hồ, Mac để ở thanh trên cùng.</li>
+      <li><b>Trong Workshop, mở Thiết lập, mục Cỡ Qwen trên máy</b>Chọn cỡ có ghi “Hợp với máy này”.</li>
+      <li><b>Chọn khối Tài liệu Tuyệt mật rồi bấm Tải phần đã chọn</b>Đừng tự tải model bằng lệnh: Workshop chỉ dùng đúng các bản nó biết.</li>
+    </ol>
+    <p class="dan">Đã cài Ollama và có model từ trước? Giữ nguyên, không cần cài lại. Workshop chỉ tải thêm bản nào còn thiếu.</p>
+  </section>
+  <section id="kiem">
+    <h2>4. Kiểm lại lần cuối</h2>
+    <p>Mở trang Thiết lập của Workshop, bấm Kiểm tra lại.</p>
+    <ul class="thuong"><li>Mục Key của bạn có ít nhất một hãng ghi “Đã có key”.</li><li>Khối bạn muốn làm ghi “Đã đủ phần cần tải”.</li></ul>
+    <p class="hd"><a href="huong-dan.html">Làm việc đầu tiên</a></p>
+  </section>
+</main>
+<footer>
+  <div class="khung">
+    <p>Trang này dành cho bạn bè của tác giả. Bạn được cài và dùng miễn phí; xin đừng đăng lại bộ cài hay dịch ngược phần mềm. <a href="GIAY-PHEP.txt">Đọc giấy phép</a></p>
+    <p>Có lỗi hay ý tưởng? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCnk3tFpc62gpES6MUxeapqPNou0ANoE16ldsWdOS7lVvhgw/viewform">Viết vào form góp ý</a>, đừng ghi key hay thông tin riêng tư. Trang này không đặt cookie và không theo dõi bạn.</p>
+    <p id="loi-ung-ho" hidden><a href="ung-ho.html">Hỗ trợ nhà sáng tạo nhỏ</a></p>
+  </div>
+</footer>
+<script src="chung.js"></script>
+</body>
+</html>
