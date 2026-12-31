@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn cài và dùng Workshop 0.1.4.1 trên Mac</title>
+<style>
+  body { margin: 0; background: #fff; color: #1e201f; font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  h1 { font-size: 32px; line-height: 1.25; margin: 0 0 8px; text-wrap: balance; }
+  h2 { font-size: 22px; line-height: 1.3; margin: 44px 0 10px; padding-top: 14px; border-top: 4px solid #ffc803; }
+  p, ul, ol, table { margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+  a { color: #14507a; }
+  code { font: 15px/1.5 ui-monospace, Menlo, monospace; background: #f1f1ec; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid #dcdcd5; }
+  img { display: block; max-width: 100%; height: auto; border: 1px solid #cfcfc8; border-radius: 6px; margin: 6px 0 18px; }
+  td:first-child { white-space: nowrap; }
+  @media (max-width: 560px) { td:first-child { white-space: normal; } }
+  .note { background: #fdf3d4; padding: 12px 16px; border-radius: 6px; }
+  .wide { overflow-x: auto; }
+  @media print { body { font-size: 11pt; } main { max-width: none; padding: 0; } h2, tr, img { break-inside: avoid; } h2 { break-after: avoid; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Cài và dùng Workshop 0.1.4.1 trên Mac</h1>
+<p class="note"><b>Đây là bản Mac đầu tiên, đang thử.</b> Phần tài liệu là phần nên thử trước. Hình, video, code và giọng đọc cần Docker và chưa được thử trên Mac.</p>
+<p>Workshop chạy trên máy bạn. Bạn đưa yêu cầu, Workshop lập kế hoạch, chia việc cho nhiều model AI, cho hai model khác kiểm lại, và chỉ lưu khi bạn duyệt. Bộ cài không kèm key, tài khoản hay dữ liệu của ai.</p>
+
+<h2>1. Trước khi cài</h2>
+<ul>
+  <li>Mac dùng chip Apple (M1 trở lên), macOS 13 trở lên. Máy chip Intel chưa dùng được.</li>
+  <li>Khoảng 300 MB trống cho phần mềm. Muốn làm hình và video thì nên trống khoảng 40 GB.</li>
+  <li>Đủ 18 tuổi nếu dùng Gemini: Google chỉ cho người từ 18 tuổi dùng API của họ.</li>
+  <li>Bạn ở châu Âu (EEA), Anh hoặc Thụy Sĩ thì Google yêu cầu dùng gói trả phí, không dùng gói miễn phí với phần mềm này.</li>
+  <li>Muốn làm code, hình, trang web hay video thì cài thêm <a href="https://www.docker.com/products/docker-desktop/">Docker Desktop</a>. Docker miễn phí cho cá nhân, học tập và công ty nhỏ (dưới 250 người và doanh thu dưới 10 triệu đô la một năm). Chỉ viết tài liệu chữ thì không cần.</li>
+</ul>
+
+<h2>2. Cài</h2>
+<p>Chỉ mở tệp do chính người bạn tin gửi. Muốn kiểm tệp còn nguyên thì mở <b>Terminal</b>, gõ:</p>
+<p><code>shasum -a 256 ~/Downloads/Workshop-0.1.4.1-mac-chip-apple.tar.gz</code></p>
+<p>Dãy hiện ra phải trùng với mã người gửi báo cho bạn qua một kênh khác. Mã của bản này là:</p>
+<p><code>82b7a58b1ed2119168179677029c40679f828b91a98bf24483ba33ef6997585a</code></p>
+<ol>
+  <li>Bấm đúp vào tệp <code>.tar.gz</code> để giải nén, sẽ thấy <b>Workshop</b>.</li>
+  <li><b>Kéo Workshop vào thư mục Applications (Ứng dụng)</b> rồi mới mở. Mở ngay trong Downloads thì nó không chạy.</li>
+  <li>Mở Workshop. Lần đầu macOS chặn và báo không kiểm được phần mềm, vì bản này chưa đăng ký với Apple. Bấm <b>Done (Xong)</b>, đừng bấm Move to Trash.</li>
+  <li>Mở <b>System Settings (Cài đặt hệ thống)</b>, vào <b>Privacy &amp; Security (Quyền riêng tư &amp; Bảo mật)</b>, kéo xuống dưới, bấm <b>Open Anyway (Vẫn mở)</b> cạnh tên Workshop, rồi xác nhận. Chỉ phải làm một lần.</li>
+</ol>
+<p class="note">Mã không trùng thì xóa tệp. <b>Đừng tắt Gatekeeper</b> và đừng chạy lệnh lạ trong Terminal để mở cho được. Nếu macOS báo Workshop "bị hỏng", hãy chụp màn hình gửi người đưa bạn phần mềm.</p>
+
+<h2>3. Chọn nơi lưu</h2>
+<p>Workshop mở một trang trong trình duyệt, không có cửa sổ riêng và không hiện ở Dock. Đóng trang thì Workshop vẫn chạy; muốn tắt hẳn thì bấm <b>Tắt Workshop</b> ở cuối thanh bên.</p>
+<p>Lần đầu mở, bạn đọc giấy phép rồi chọn hai thư mục. Chỗ gợi ý thường là đủ.</p>
+<ul>
+  <li><b>Vùng lưu</b> giữ sản phẩm bạn đã duyệt. Hãy sao lưu thư mục này.</li>
+  <li><b>Vùng xử lý</b> giữ tệp đang làm dở. Không cần sao lưu.</li>
+  <li>Workshop không nhận ổ mạng, ổ USB, ổ ngoài, iCloud Drive, Desktop, Documents hay thư mục có sẵn, để dữ liệu không ra khỏi máy và người khác dùng chung máy không mở được. Bấm <b>Chọn thư mục</b> rồi chọn một thư mục có sẵn thì Workshop tạo thư mục mới bên trong nó.</li>
+</ul>
+
+<h2>4. Nhập key</h2>
+<p>Key là mật khẩu để Workshop dùng model bằng tài khoản của bạn. Cần ít nhất một key, có cả hai thì việc kiểm chéo tốt hơn.</p>
+<ol>
+  <li>Tạo key miễn phí ở <a href="https://aistudio.google.com/apikey">trang của Google</a> và <a href="https://console.groq.com/keys">trang của Groq</a>.</li>
+  <li>Dán vào trang <b>Thiết lập</b> của Workshop rồi bấm <b>Lưu key</b>. Trình duyệt hỏi có lưu mật khẩu không thì chọn không.</li>
+</ol>
+<ul>
+  <li><b>Không gửi key cho ai</b>, kể cả người đưa bạn bộ cài. Key nằm trong Keychain của máy bạn. macOS có thể hỏi mật khẩu máy để cho Workshop đọc key; ô đó là của macOS, Workshop không thấy mật khẩu.</li>
+  <li>Gemini chỉ miễn phí khi dự án Google của bạn chưa bật thanh toán.</li>
+  <li>Cloudflare và OpenRouter là tùy chọn, có phần miễn phí. DeepSeek, GPT và Claude trừ tiền theo lượt, đang khóa cho tới khi bạn tự mở.</li>
+  <li>Muốn dùng Claude: xem từng bước ở trang Thiết lập, mục <b>Claude (tùy chọn)</b>. Ở bản này Claude chỉ dùng được bằng key API và trả tiền theo lượt. Cách dùng bằng gói Pro/Max đang khóa.</li>
+  <li>Khối nào đang gập thì bấm vào tên khối để mở, ví dụ <b>Hạn mức mỗi ngày</b>.</li>
+</ul>
+
+<h2>5. Chọn phần cần tải</h2>
+<p>Vẫn ở trang Thiết lập, chọn những gì bạn định làm rồi bấm <b>Tải phần đã chọn</b>. Lúc nào cũng quay lại tải thêm được.</p>
+<div class="wide"><table>
+  <tr><th>Bạn muốn</th><th>Cần có</th><th>Tải khoảng</th></tr>
+  <tr><td>Tài liệu chữ, xuất Word</td><td>Không cần thêm gì</td><td>0</td></tr>
+  <tr><td>Code Python</td><td>Docker</td><td>0,2 GB</td></tr>
+  <tr><td>Hình, tranh, video, bản PDF của tài liệu</td><td>Docker</td><td>1,6 GB</td></tr>
+  <tr><td>Trang web</td><td>Docker</td><td>1,8 GB</td></tr>
+  <tr><td>Giọng đọc cho video</td><td>Docker</td><td>3,1 GB</td></tr>
+  <tr><td>Đọc chữ trong ảnh, tài liệu Tuyệt mật</td><td><a href="https://ollama.com/download">Ollama</a></td><td>2 đến 6 GB</td></tr>
+</table></div>
+<p>Tài liệu Tuyệt mật do Qwen chạy ngay trên máy viết. Mục <b>Cỡ Qwen trên máy</b> gợi ý cỡ hợp với RAM của bạn. Workshop mới đo bản 4B; máy dưới 8GB RAM thì không nên dùng.</p>
+
+<h2>6. Làm việc đầu tiên</h2>
+<ol>
+  <li>Bấm <b>Việc mới</b>, tạo dự án, chọn loại sản phẩm và viết yêu cầu, mỗi dòng một ý. Càng cụ thể càng tốt: "Dài 1000 đến 1400 từ" hơn "viết dài".</li>
+  <li>Bấm <b>Lập kế hoạch</b>. Đọc kỹ, sửa chỗ chưa đúng rồi bấm <b>Duyệt và chạy</b> ở cuối trang. Cột bên phải ghi nội dung nào gửi tới hãng nào.</li>
+</ol>
+<ol start="3">
+  <li>Chờ Workshop viết và kiểm. Khi hiện <b>Chờ bạn duyệt sản phẩm</b> thì đọc bài.</li>
+  <li>Chưa ưng thì ghi vào ô <b>Bạn muốn sửa gì?</b> rồi gửi. Ưng thì bấm <b>Duyệt và lưu</b>.</li>
+</ol>
+<p class="note"><b>Model vẫn có thể sai</b>, kể cả khi mọi bước ghi Đạt. Hãy tự kiểm số liệu, tên riêng và trích dẫn trước khi nộp hay gửi đi. Làm bài cho trường thì theo quy định về AI của trường bạn.</p>
+
+<h2>7. Những thứ dùng thêm</h2>
+<ul>
+  <li><b>Bản PDF:</b> khi duyệt tài liệu, giữ dấu ở ô <b>Lưu kèm bản PDF</b>. Cần Docker và phần Hình, tranh, video.</li>
+  <li><b>Chia sẻ:</b> ở sản phẩm đã duyệt, <b>Gửi nhanh</b> mở bảng chia sẻ của macOS, tùy trình duyệt. Tệp Word không gửi kiểu này được, hãy bấm <b>Mở thư mục</b> rồi kéo tệp vào Zalo hay email.</li>
+  <li><b>Kỹ năng:</b> lời dặn cho từng loại việc. Có sẵn chín kỹ năng; bạn tự viết, hoặc tải tệp <code>.md</code> lên. Kỹ năng mới chỉ có tác dụng sau khi bạn đọc và bật.</li>
+  <li><b>Hoạt cảnh trong video:</b> vật có hình thật di chuyển, quay, nước dâng. Trong yêu cầu, tả rõ cái gì chuyển động.</li>
+  <li><b>Thông báo:</b> xem việc nào xong, việc nào chờ bạn, và chọn loại nào được báo.</li>
+  <li><b>Góp ý:</b> báo lỗi hoặc đề xuất. Phần này mở một biểu mẫu trên mạng, nên đừng ghi key hay nội dung riêng tư.</li>
+</ul>
+
+<h2>8. Chọn đúng mức bảo vệ</h2>
+<div class="wide"><table>
+  <tr><th>Mức</th><th>Dùng khi</th><th>Nội dung đi đâu</th></tr>
+  <tr><td>Công khai</td><td>Ai đọc cũng được</td><td>Model miễn phí. Google có thể dùng để cải thiện sản phẩm, và có thể có người đọc</td></tr>
+  <tr><td>Riêng tư</td><td>Có tên, số điện thoại, việc của công ty</td><td>Chỉ model trên máy, cần Ollama</td></tr>
+  <tr><td>Tuyệt mật</td><td>Tuyệt đối không được ra ngoài</td><td>Chỉ model trên máy, cần Ollama</td></tr>
+</table></div>
+<p>Workshop tự nâng mức khi thấy dấu hiệu riêng tư, nhưng không nhận ra được mọi thứ. Bạn là người quyết cuối cùng.</p>
+
+<h2>9. Khi gặp trục trặc</h2>
+<div class="wide"><table>
+  <tr><th>Bạn thấy</th><th>Hãy làm</th></tr>
+  <tr><td>Bấm biểu tượng mà không thấy gì</td><td>Chờ khoảng 20 giây ở lần đầu. Vẫn không có thì gửi tệp <code>~/Library/Logs/Workshop/workshop.log</code> cho người đưa bạn phần mềm</td></tr>
+  <tr><td>Safari báo không mở được trang</td><td>Đặt Chrome hoặc Edge làm trình duyệt mặc định rồi mở lại Workshop</td></tr>
+  <tr><td>Key bị từ chối</td><td>Tạo key mới ở trang của hãng, dán lại cả chuỗi, không dư dấu cách</td></tr>
+  <tr><td>Hết hạn mức, hoặc model không trả lời kịp</td><td>Workshop tự đổi model. Không còn model nào thì việc tạm dừng, để đó rồi chạy tiếp sau</td></tr>
+  <tr><td>Docker chưa chạy</td><td>Mở Docker Desktop, chờ nó sẵn sàng rồi bấm <b>Kiểm tra lại</b></td></tr>
+  <tr><td>Chói mắt, hoặc màn hình chật</td><td>Bấm <b>Màu giao diện</b> ở cuối thanh bên để chọn sáng, tối và tông màu. Bấm biểu tượng cạnh chữ Workshop để thu thanh bên</td></tr>
+  <tr><td>Đóng nhầm trang</td><td>Mở lại Workshop bằng biểu tượng. Việc đang làm được giữ lại</td></tr>
+</table></div>
+
+<h2>10. Cập nhật, sao lưu, gỡ</h2>
+<ul>
+  <li><b>Cập nhật:</b> bấm <b>Tắt Workshop</b>, rồi kéo bản mới vào Applications và chọn thay bản cũ. Lần mở đầu của bản mới lại phải bấm Open Anyway, và macOS có thể hỏi lại quyền đọc key. Dữ liệu và key giữ nguyên. Mở lại mà thấy dòng "Có cấu hình model mới" thì bấm <b>Xem và cập nhật</b>, rồi <b>Cập nhật cấu hình</b>. Lên bản mới thì phần Hình, tranh, video, trang web thường phải tải lại: vào <b>Thiết lập</b>, chọn phần đó rồi bấm <b>Tải phần đã chọn</b>.</li>
+  <li><b>Sao lưu:</b> chép cả vùng lưu sang ổ khác.</li>
+  <li><b>Gỡ:</b> vào <b>Thiết lập</b>, mục <b>Gỡ Workshop khỏi máy</b>, xóa key nếu không định cài lại. Bấm <b>Tắt Workshop</b>, rồi kéo Workshop vào Thùng rác. Dữ liệu của bạn vẫn còn ở hai thư mục đã chọn.</li>
+</ul>
+
+<h2>11. Giấy phép</h2>
+<p>Workshop được chia sẻ riêng cho bạn: bạn cài và dùng miễn phí trên các máy của mình. <b>Đừng đưa lại hay đăng bộ cài lên mạng, đừng dịch ngược, sửa phần mềm hay lấy mã của Workshop</b> khi người viết chưa đồng ý bằng văn bản. Bản bị sửa sẽ không mở. Ai cần dùng thì hỏi người đã gửi cho bạn. Tài liệu, mã, hình và video bạn làm ra thì người viết Workshop không đòi quyền gì.</p>
+</main>
+</body>
+</html>

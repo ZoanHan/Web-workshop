@@ -1,0 +1,40 @@
+﻿WORKSHOP - GIẤY PHÉP DÙNG RIÊNG
+
+Bản quyền (c) 2026 thuộc về tác giả Workshop, tức người đã đưa bộ cài này cho bạn.
+Workshop được cho phép dùng, không được bán hay cho đi. Mọi quyền không ghi dưới đây đều được giữ lại.
+
+1. Bạn được làm gì
+   Người được tác giả đưa trực tiếp bộ cài được cài và dùng Workshop miễn phí, trên các máy của chính mình, cho việc cá nhân, học tập và công việc của mình. Bạn được giữ một bản sao bộ cài để dự phòng, và được sửa cấu hình, xem và chép dữ liệu của chính bạn.
+
+2. Bạn không được làm gì nếu tác giả chưa đồng ý
+   a) Lấy mã nguồn: dịch ngược, giải mã, tháo rời hay tìm cách dựng lại mã nguồn, thuật toán, câu lệnh gửi model hoặc cấu trúc bên trong của Workshop, kể cả bằng công cụ AI.
+   b) Can thiệp: sửa tệp phần mềm, chèn mã, gỡ hay vượt qua phép kiểm toàn vẹn, cổng dữ liệu, giới hạn hoặc bất kỳ biện pháp bảo vệ nào của Workshop.
+   c) Khai thác: dùng mã, giao diện hay một phần của Workshop trong sản phẩm khác, để làm sản phẩm tương tự, hoặc để huấn luyện model.
+   d) Phát tán: đưa lại, đăng lên mạng, bán, cho thuê bộ cài hoặc bất kỳ phần nào; phát hành bản đã sửa; đưa mã đã lấy được cho người khác.
+   đ) Xóa hay đổi dòng bản quyền và giấy phép này.
+   Người khác muốn dùng thì hỏi tác giả.
+
+3. Đồng ý nghĩa là gì
+   Là lời đồng ý bằng văn bản do chính tác giả gửi cho bạn, nói rõ việc được làm. Tin nhắn hoặc email cũng được. Tác giả im lặng, hoặc đã đưa bộ cài cho bạn, không phải là đồng ý với các việc ở mục 2.
+
+4. Biện pháp bảo vệ
+   Bản chia sẻ chỉ có mã đã biên dịch và được niêm phong; bản bị sửa sẽ không mở. Đây là biện pháp công nghệ để bảo vệ quyền tác giả. Đọc được một phần mã, ví dụ phần chạy trong Docker hay trong trình duyệt, không có nghĩa là được phép dùng lại phần đó.
+   Thấy lỗ hổng bảo mật thì xin báo riêng cho tác giả, đừng công bố hay thử trên máy người khác.
+
+5. Sản phẩm bạn làm ra
+   Tác giả không đòi quyền gì với tài liệu, mã, hình hay video bạn làm bằng Workshop. Chúng vẫn theo điều khoản của hãng cung cấp model mà bạn dùng.
+
+6. Tài khoản và key
+   Bạn dùng tài khoản và key của chính mình, và tự tuân theo điều khoản của từng hãng, gồm điều kiện về tuổi, nơi ở và chi phí. Tác giả không nhận key hay dữ liệu nào từ máy bạn.
+
+7. Phần của người khác
+   Workshop có kèm và tải về một số phần do người khác làm. Các phần đó theo giấy phép riêng của chúng, và giấy phép này không hạn chế quyền mà chúng cho bạn. Xem GIAY-PHEP-BEN-THU-BA.txt.
+
+8. Không bảo đảm
+   Workshop được đưa nguyên trạng, không kèm bảo đảm nào. Model AI có thể trả lời sai, bạn tự kiểm tra trước khi dùng. Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm về thiệt hại phát sinh từ việc dùng Workshop.
+
+9. Vi phạm và chấm dứt
+   Làm một việc ở mục 2 khi chưa được đồng ý thì quyền dùng chấm dứt ngay: bạn phải gỡ Workshop, xóa mọi bản sao và phần mã đã lấy được. Tác giả giữ quyền yêu cầu bồi thường và xử lý theo pháp luật về sở hữu trí tuệ. Dữ liệu của bạn vẫn là của bạn.
+
+10. Pháp luật
+   Giấy phép này theo pháp luật Việt Nam. Điều nào ở đây trái với quyền mà pháp luật bắt buộc dành cho bạn thì điều đó không áp dụng, phần còn lại vẫn có hiệu lực.
