@@ -32,7 +32,7 @@
       <li><b>Đăng nhập tài khoản Google, đồng ý điều khoản</b>Google yêu cầu từ 18 tuổi. Người mới thường được tạo sẵn một dự án và một key.</li>
       <li><b>Chưa thấy key nào thì bấm Create API key</b>Đừng bật thanh toán cho dự án này, vì khi đó không còn là gói miễn phí.</li>
       <li><b>Bấm biểu tượng sao chép cạnh key</b>Chép cả dãy, đừng bôi đen bằng tay vì dễ thiếu.</li>
-      <li><b>Trong Workshop, mở Thiết lập, mục Key của bạn</b>Dán vào hàng Gemini rồi bấm Lưu key. Workshop tự kiểm và báo key có dùng được không.</li>
+      <li><b>Trong Workshop, tới bước Lấy key</b>Lần mở đầu Workshop tự dẫn bạn tới đây; sau này thì mở Thiết lập, bấm Thiết lập từng bước. Dán vào ô Gemini rồi bấm Lưu key. Workshop tự kiểm và báo key có dùng được không.</li>
     </ol>
     <h3 style="margin-top:20px;font-size:21px">Key Groq</h3>
     <a class="mo" href="https://console.groq.com/keys" target="_blank" rel="noreferrer">Mở trang lấy key Groq</a>
@@ -52,12 +52,12 @@
       <li><b>Tải đúng bản cho máy</b>Windows thường là AMD64, kể cả máy dùng chip Intel. Mac chip M thì chọn Apple Silicon.</li>
       <li><b>Cài, giữ nguyên các lựa chọn có sẵn, khởi động lại máy nếu được hỏi</b>Trên Windows, Docker có thể yêu cầu cài thêm WSL, bạn đồng ý.</li>
       <li><b>Mở Docker Desktop và chờ</b>Bỏ qua bước đăng nhập nếu bị hỏi. Khi Docker báo Engine running là sẵn sàng.</li>
-      <li><b>Trong Workshop, mở Thiết lập, chọn khối muốn làm rồi bấm Tải phần đã chọn</b>Có thể mất vài chục phút. Lần sau không phải tải lại.</li>
+      <li><b>Trong Workshop, tới bước Tải phần thiếu rồi bấm Tải tất cả</b>Có thể mất vài chục phút. Lần sau không phải tải lại.</li>
     </ol>
     <details class="loi"><summary>Docker báo lỗi hoặc không chạy</summary><div>
       <p><b>Báo thiếu virtualization:</b> tính năng ảo hóa đang tắt trong BIOS của máy. Tìm “bật ảo hóa” kèm tên máy bạn, hoặc nhờ người rành giúp.</p>
       <p><b>Báo WSL cũ hoặc thiếu:</b> mở PowerShell bằng quyền quản trị, gõ <code>wsl --update</code>, xong thì khởi động lại máy.</p>
-      <p><b>Workshop vẫn báo chưa có Docker:</b> xem Docker Desktop đã mở chưa, rồi bấm Kiểm tra lại ở trang Thiết lập.</p>
+      <p><b>Workshop vẫn báo chưa có Docker:</b> xem Docker Desktop đã mở chưa. Bước Docker trong Thiết lập từng bước tự nhận ra khi nó sẵn sàng.</p>
       <p><b>Máy quá cũ:</b> Docker cần Windows 10 bản 22H2 hoặc Windows 11 bản 23H2 trở lên.</p>
     </div></details>
   </section>
@@ -67,14 +67,14 @@
     <a class="mo" href="https://ollama.com/download" target="_blank" rel="noreferrer">Mở trang tải Ollama</a>
     <ol class="buoc">
       <li><b>Tải, cài và mở Ollama</b>Nó chạy ẩn. Windows để biểu tượng ở khay cạnh đồng hồ, Mac để ở thanh trên cùng.</li>
-      <li><b>Trong Workshop, mở Thiết lập, mục Cỡ Qwen trên máy</b>Chọn cỡ có ghi “Hợp với máy này”.</li>
+      <li><b>Trong Workshop, tới bước Ollama</b>Workshop gợi ý cỡ Qwen hợp với máy. Máy đã có sẵn cỡ nào thì bấm Dùng bản đã có.</li>
       <li><b>Chọn khối Tài liệu Tuyệt mật rồi bấm Tải phần đã chọn</b>Đừng tự tải model bằng lệnh: Workshop chỉ dùng đúng các bản nó biết.</li>
     </ol>
     <p class="dan">Đã cài Ollama và có model từ trước? Giữ nguyên, không cần cài lại. Workshop chỉ tải thêm bản nào còn thiếu.</p>
   </section>
   <section id="kiem">
     <h2>4. Kiểm lại lần cuối</h2>
-    <p>Mở trang Thiết lập của Workshop, bấm Kiểm tra lại.</p>
+    <p>Mở Thiết lập từng bước trong Workshop. Bước nào xong thì có dấu tích.</p>
     <ul class="thuong"><li>Mục Key của bạn có ít nhất một hãng ghi “Đã có key”.</li><li>Khối bạn muốn làm ghi “Đã đủ phần cần tải”.</li></ul>
     <p class="hd"><a href="huong-dan.html">Làm việc đầu tiên</a></p>
   </section>

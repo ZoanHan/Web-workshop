@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Tải Workshop cho Windows và Mac chip Apple.">
-<title>Tải Workshop 0.1.4.2</title>
+<title>Tải Workshop 0.1.5</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="chung.css">
 </head>
@@ -15,18 +15,18 @@
 <header class="dau">
   <div class="khung">
     <div>
-      <h1>Tải Workshop 0.1.4.2</h1>
+      <h1>Tải Workshop 0.1.5</h1>
       <p class="y">Chọn đúng máy của bạn. Lần mở đầu máy sẽ cảnh báo, các bước ở ngay bên dưới.</p>
       <ul class="chon">
         <li id="win">
           <h2>Windows</h2>
           <p>Windows 11, hoặc 10 bản 1809 trở lên. Tệp 24 MB.</p>
-          <a class="tai" data-may="win" data-tep="Workshop-0.1.4.2-cai-dat.exe" href="#cai">Tải cho Windows</a>
+          <a class="tai" data-may="win" data-tep="Workshop-0.1.5-cai-dat.exe" href="#cai">Tải cho Windows</a>
         </li>
         <li id="mac">
           <h2>Mac chip Apple <span class="nhan">(bản thử)</span></h2>
-          <p>M1 trở lên, macOS 13 trở lên. Tệp 52 MB. Máy chip Intel chưa dùng được.</p>
-          <a class="tai" data-may="mac" data-tep="Workshop-0.1.4.2-mac-chip-apple.tar.gz" href="#cai">Tải cho Mac</a>
+          <p>M1 trở lên, macOS 13 trở lên. Tệp 53 MB. Máy chip Intel chưa dùng được.</p>
+          <a class="tai" data-may="mac" data-tep="Workshop-0.1.5-mac-chip-apple.tar.gz" href="#cai">Tải cho Mac</a>
         </li>
       </ul>
       <p id="bao" role="status"></p>
@@ -47,7 +47,7 @@
         <li><b>Mở tệp vừa tải</b>Trình duyệt hỏi có giữ tệp không thì chọn giữ.</li>
         <li><b>Gặp màn hình xanh thì bấm More info, rồi Run anyway</b>Gặp hộp thoại không rõ nhà phát hành thì bấm Run.</li>
         <li><b>Đồng ý giấy phép rồi bấm Cài đặt</b>Bộ cài tải thêm thư viện nên cần mạng, có thể mất vài phút.</li>
-        <li><b>Chọn nơi lưu</b>Chỗ gợi ý thường là đủ. Đừng đóng cửa sổ lệnh thu nhỏ: đóng nó là tắt Workshop.</li>
+        <li><b>Chọn nơi lưu</b>Chỗ gợi ý thường là đủ. Sau đó Workshop dẫn bạn thiết lập từng bước. Cứ để nguyên cửa sổ lệnh thu nhỏ, nó tự đóng khi bạn tắt Workshop.</li>
       </ol>
       <p class="dan">Bản 0.1.4 từng dừng ở câu “chạy thử không đạt”? Tải bản này rồi cài lại. Nếu vẫn dừng, hãy chụp nguyên ô lỗi, nay đã có mã, và gửi cho người đưa bạn trang này.</p>
       <p class="hd"><a href="huong-dan-windows.html">Đọc hướng dẫn đầy đủ cho Windows</a></p>
@@ -74,8 +74,8 @@
     <details>
       <summary>Kiểm tệp tải về có còn nguyên không</summary>
       <div>
-        <p>Windows: mở PowerShell ở thư mục chứa tệp, gõ <code>Get-FileHash .\Workshop-0.1.4.2-cai-dat.exe</code>. Kết quả phải là:<br><code>c0dc455793df5ce8e04f45524928a7672784579b046c4eb0458186e84f05e709</code></p>
-        <p>Mac: mở Terminal, gõ <code>shasum -a 256 ~/Downloads/Workshop-0.1.4.2-mac-chip-apple.tar.gz</code>. Kết quả phải là:<br><code>f5338e69f02f2a7af0b09fa55d745a6148d529f16d12cf54c6f1604d3c2d8a86</code></p>
+        <p>Windows: mở PowerShell ở thư mục chứa tệp, gõ <code>Get-FileHash .\Workshop-0.1.5-cai-dat.exe</code>. Kết quả phải là:<br><code>67550a90adc250845ce55902ef7049790bd587ca7c9ddb369aaebb67b657787a</code></p>
+        <p>Mac: mở Terminal, gõ <code>shasum -a 256 ~/Downloads/Workshop-0.1.5-mac-chip-apple.tar.gz</code>. Kết quả phải là:<br><code>23a805a691dce691b2488ca6a14ffc2d82db0eb79700186985afad75e36d1d39</code></p>
         <p>Khác thì xóa tệp và tải lại. Muốn chắc hơn, hãy hỏi người đưa bạn trang này đọc lại mã qua tin nhắn.</p>
       </div>
     </details>
